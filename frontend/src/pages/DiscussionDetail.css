@@ -1,0 +1,62 @@
+.back-btn {
+  margin-bottom: 20px;
+}
+
+.discussion-detail {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.discussion-author {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.discussion-content {
+  line-height: 1.8;
+  font-size: 16px;
+  color: #333;
+  white-space: pre-wrap;
+}
+
+.comments-section {
+  margin-top: 40px;
+}
+
+.comment-form {
+  margin: 20px 0;
+}
+
+.comment-form textarea {
+  margin-bottom: 10px;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.comment {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  border-left: 3px solid #007bff;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.comment-date {
+  color: #999;
+  font-size: 14px;
+}
+
+.comment-content {
+  color: #333;
+  line-height: 1.6;
+}
